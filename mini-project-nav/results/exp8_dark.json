@@ -1,0 +1,149 @@
+{
+ "summary": {
+  "score": 7.14,
+  "collision_rate": 0.214,
+  "episodes": 14
+ },
+ "episodes": [
+  {
+   "scene": "dark",
+   "route": "dev_dark_0",
+   "success": false,
+   "collisions": 0,
+   "time": 5.83,
+   "path_length": 8.34,
+   "reason": "left the sidewalk",
+   "episode": 0
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_1",
+   "success": false,
+   "collisions": 1,
+   "time": 4.07,
+   "path_length": 3.01,
+   "reason": "collision",
+   "episode": 1
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_2",
+   "success": false,
+   "collisions": 0,
+   "time": 2.87,
+   "path_length": 3.98,
+   "reason": "left the sidewalk",
+   "episode": 2
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_3",
+   "success": false,
+   "collisions": 0,
+   "time": 6.53,
+   "path_length": 9.45,
+   "reason": "left the sidewalk",
+   "episode": 3
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_4",
+   "success": false,
+   "collisions": 1,
+   "time": 6.28,
+   "path_length": 7.61,
+   "reason": "collision",
+   "episode": 4
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_5",
+   "success": false,
+   "collisions": 0,
+   "time": 8.0,
+   "path_length": 11.66,
+   "reason": "left the sidewalk",
+   "episode": 5
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_6",
+   "success": false,
+   "collisions": 0,
+   "time": 4.45,
+   "path_length": 6.34,
+   "reason": "left the sidewalk",
+   "episode": 6
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_7",
+   "success": false,
+   "collisions": 0,
+   "time": 4.72,
+   "path_length": 5.77,
+   "reason": "left the sidewalk",
+   "episode": 7
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_8",
+   "success": false,
+   "collisions": 1,
+   "time": 3.05,
+   "path_length": 4.2,
+   "reason": "collision",
+   "episode": 8
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_9",
+   "success": false,
+   "collisions": 0,
+   "time": 3.27,
+   "path_length": 3.81,
+   "reason": "left the sidewalk",
+   "episode": 9
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_10",
+   "success": false,
+   "collisions": 0,
+   "time": 2.95,
+   "path_length": 4.06,
+   "reason": "left the sidewalk",
+   "episode": 10
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_11",
+   "success": false,
+   "collisions": 0,
+   "time": 2.55,
+   "path_length": 3.43,
+   "reason": "left the sidewalk",
+   "episode": 11
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_12",
+   "success": false,
+   "collisions": 0,
+   "time": 10.78,
+   "path_length": 11.05,
+   "reason": "left the sidewalk",
+   "episode": 12
+  },
+  {
+   "scene": "dark",
+   "route": "dev_dark_13",
+   "success": true,
+   "collisions": 0,
+   "time": 12.73,
+   "path_length": 13.78,
+   "reason": "goal reached",
+   "episode": 13
+  }
+ ]
+}
